@@ -1,4 +1,4 @@
-**Your own streaming service.**
+**Open-Source Self-Hosted Media Server.**
 
 Overfin lets you share your films and series with family and friends the way a streaming service would: sign-in by email and invitation, profiles with PINs, kids profiles limited by age, recommendations, wishlists and a clean app. Its catalog covers every film and series, whether you have it or not, and your server can pair with friends' servers so their libraries show up on your site too.
 
